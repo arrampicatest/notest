@@ -1,4 +1,4 @@
-const C='trumpetest-v1.0',FILES=['./','index.html','manifest.webmanifest','icon-152.png','icon-167.png','icon-180.png','icon-192.png','icon-512.png','icon-maskable-512.png'];
+const C='trumpetest-v1.1',FILES=['./','index.html','manifest.webmanifest','icon-152.png','icon-167.png','icon-180.png','icon-192.png','icon-512.png','icon-maskable-512.png'];
 // tutti i file o niente: se il download si interrompe resta in uso la versione di prima, completa
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 // si cancellano solo le proprie copie vecchie, mai quelle delle altre app sullo stesso indirizzo
