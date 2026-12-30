@@ -1,4 +1,4 @@
-# TrumpeTest e CanTest
+# NoTest
 
 Lettura a prima vista per tromba in Si♭ e voce: quattro battute da leggere, quattro da suonare o cantare.
 

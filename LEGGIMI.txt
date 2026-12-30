@@ -1,4 +1,4 @@
-TrumpeTest e CanTest, V 1.1
+NoTest, V 1.1 (TrumpeTest per la tromba, CanTest per la voce)
 Lettura a prima vista per tromba in Si bemolle e voce: quattro battute da leggere, quattro da suonare o cantare.
 
 METTERLA ONLINE
