@@ -1,0 +1,23 @@
+TrumpeTest e CanTest, V 1.0
+Lettura a prima vista per tromba in Si bemolle e voce: quattro battute da leggere, quattro da suonare o cantare.
+
+METTERLA ONLINE
+Tutti i file di questa cartella vanno insieme, nella stessa posizione. Il microfono funziona solo da un indirizzo https (per esempio GitHub Pages).
+
+PRIVACY
+L'audio resta in memoria solo il tempo di dare il voto. Non viene salvato ne' inviato. Livelli, BPM e spartiti caricati restano sul dispositivo.
+
+SPARTITI
+- OpenScore Lieder Corpus (CC0).
+- Open Songbook di Mark Veltzer (progetto MIT/GPLv3) e OpenEWLD: usate solo le melodie dei brani scelti.
+- Slave Songs of the United States, 1867, trascrizione di Marcus Brinkmann (CC BY-SA 2.0 o successiva); frasi trasportate e riscritte in 4/4.
+- Ryan's Mammoth Collection, 1883, e raccolta di James Aird, 1782-1797, dalle trascrizioni di music21.
+I brani liberi da diritti solo dal 1 gennaio 2027 compaiono da quella data.
+Caratteri: Leipzig e Outfit (SIL Open Font License).
+
+REGISTRAZIONI USATE PER LE PROVE (non sono dentro l'app)
+- ChoraleBricks, Balke, Berndt, Mueller, 2025 (CC BY 4.0).
+- VocalSet, Wilkins e altri, 2018, e Annotated-VocalSet, 2022 (CC BY 4.0).
+- SSVD v2.0, Sight-singing Vocal Dataset.
+
+Estensioni delle voci: New Harvard Dictionary of Music.
